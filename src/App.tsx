@@ -5,6 +5,7 @@ import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
 import { ThemeProvider } from "@/components/ThemeProvider";
 import { useAuthStore } from "@/stores/useAuthStore";
+import SiteAssistant from "@/components/SiteAssistant";
 
 // Pages
 import Landing from "./pages/Landing";
@@ -57,6 +58,8 @@ const App = () => (
         <Toaster />
         <Sonner />
         <BrowserRouter>
+          {/* Global Site Assistant - appears on all pages */}
+          <SiteAssistant />
           <Routes>
             {/* Public Routes */}
             <Route path="/" element={<Landing />} />
